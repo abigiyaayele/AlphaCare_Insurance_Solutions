@@ -1,0 +1,31 @@
+# The pipeline as DVC stages: `dvc repro` re-runs only what changed.
+stages:
+  build:
+    cmd: alphacare build
+    deps: [src/alphacare/data]
+    params: [configs/default.yaml: [source, portfolio]]
+    outs:
+      - data/raw
+      - data/processed/portfolio.parquet
+  analyse:
+    cmd: alphacare analyse
+    deps: [src/alphacare/analysis, data/processed/portfolio.parquet]
+    params: [configs/default.yaml: [seed, tests, model.bootstrap]]
+    outs:
+      - reports/hypothesis_tests.csv: {cache: false}
+  model:
+    cmd: alphacare model
+    deps: [src/alphacare/models/claims.py, data/processed/portfolio.parquet]
+    params: [configs/default.yaml: [seed, model]]
+    outs:
+      - models/claims.joblib
+    metrics:
+      - reports/model_comparison.csv: {cache: false}
+  price:
+    cmd: alphacare price
+    deps: [src/alphacare/models, src/alphacare/analysis, data/processed/portfolio.parquet]
+    params: [configs/default.yaml: [seed, model, pricing]]
+    outs:
+      - models/price.joblib
+    metrics:
+      - reports/price_candidate.json: {cache: false}
