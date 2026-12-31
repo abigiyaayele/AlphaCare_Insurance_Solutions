@@ -1,0 +1,4 @@
+car_id,driver_age,bonus_malus,drivers,vehicle_age,premium,vehicle_class,vehicle_power,region,area,fuel,garage,channel,pay_frequency,usage,premium_windscreen,premium_damage,premium_fire,premium_accident_1,premium_accident_2,premium_theft
+example-1,52,50,1,16,245.0,Cheaper,P9,Center,A3,Regular,Closed zbox,A,Annual,Private+trip to office,12,0,0,0,0,0
+example-2,36,64,1,4,520.0,Cheap,P11,Paris area,A9,Diesel,Street,A,Half-yearly,Private+trip to office,30,150,6,30,0,60
+example-3,23,95,1,8,690.0,Medium low,P12,Headquarters,A5,Diesel,Closed collective parking,A,Monthly,Private+trip to office,45,0,8,0,45,90

@@ -1,0 +1,56 @@
+feature,value,relative_rate
+bonus_malus,50,1.0
+bonus_malus,60,1.0342
+bonus_malus,76,1.1663
+bonus_malus,95,1.3925
+bonus_malus,110,1.6784
+driver_age,38,1.0
+driver_age,20,0.9604
+driver_age,28,0.9695
+driver_age,50,0.9877
+driver_age,65,0.9
+vehicle_age,7,1.0
+vehicle_age,0,0.8365
+vehicle_age,3,0.9348
+vehicle_age,12,0.8951
+vehicle_age,18,0.669
+has_windscreen,0,1.0
+has_windscreen,1,1.6884
+has_damage,0,1.0
+has_damage,1,1.1593
+has_fire,0,1.0
+has_fire,1,1.2348
+has_accident_1,0,1.0
+has_accident_1,1,0.9892
+has_accident_2,0,1.0
+has_accident_2,1,1.0644
+has_theft,0,1.0
+has_theft,1,0.9427
+region,Center,1.0
+region,Headquarters,1.1747
+region,Paris area,1.0615
+region,South West,1.0317
+area,A5,1.0
+area,A3,0.9665
+area,A2,0.937
+area,A7,0.9805
+area,A4,1.0822
+area,A9,1.1351
+area,A8,1.1393
+area,Other,1.1416
+fuel,Regular,1.0
+fuel,Diesel,1.1955
+garage,Closed zbox,1.0
+garage,Closed collective parking,1.0462
+garage,Opened collective parking,1.0761
+garage,Street,1.1271
+channel,A,1.0
+channel,L,0.9448
+channel,B,0.9093
+pay_frequency,Half-yearly,1.0
+pay_frequency,Annual,0.9459
+pay_frequency,Quarterly,1.0242
+pay_frequency,Monthly,1.1611
+usage,Private+trip to office,1.0
+usage,Professional,1.3247
+usage,Professional run,1.5887

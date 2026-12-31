@@ -1,0 +1,15 @@
+{
+  "cars": 32114,
+  "contracts": 17155,
+  "claims": 4534,
+  "premium": 13545455.6,
+  "claim_cost": 5496932.0,
+  "claims_per_100_cars": 14.118453011147786,
+  "average_premium": 421.7928504701999,
+  "loss_ratio": 0.4058137402185276,
+  "loss_ratio_capped": 0.33437804779338687,
+  "largest_claim_cost": 633790.0,
+  "largest_share_of_cost": 0.11529886125569681,
+  "cars_above_cap": 16,
+  "detectable_rate_ratio_gender": 1.0923748562361437
+}

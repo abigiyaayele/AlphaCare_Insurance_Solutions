@@ -1,0 +1,13 @@
+group_by,metric,p_value,p_permutation,p_first_half,p_second_half,p_like_for_like,p_without_cap,p_holm,supported,holds_in_both_halves
+region,frequency,0.00019,0.001,0.00649,0.00252,0.00145,,0.00206,True,True
+region,severity,0.05313,,0.38361,0.1769,,,0.3188,False,False
+region,margin,0.00181,0.0025,0.11154,0.00044,,0.84047,0.01629,True,False
+region,loss_ratio,0.57452,,0.71573,0.14325,,,1.0,False,False
+area,frequency,0.00108,0.0015,0.01596,0.06069,0.00111,,0.01085,True,False
+area,severity,0.00676,,0.36602,0.00365,,,0.05402,False,False
+area,margin,0.0,0.0005,0.00256,0.0,,0.00018,1e-05,True,True
+area,loss_ratio,0.99299,,0.73575,0.66607,,,1.0,False,False
+gender,frequency,0.20304,0.49175,0.59949,0.20371,0.99916,,0.81217,False,False
+gender,severity,0.1175,,0.42268,0.15614,,,0.58748,False,False
+gender,margin,0.00675,0.10795,0.05454,0.0564,,0.58602,0.05402,False,False
+gender,loss_ratio,0.41264,,0.80738,0.34313,,,1.0,False,False

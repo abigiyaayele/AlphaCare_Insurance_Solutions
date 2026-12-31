@@ -1,0 +1,18 @@
+name,level,failures,detail,passed
+required fields present,error,0,premium rows,True
+gender is known,error,0,premium rows,True
+region is known,error,0,premium rows,True
+fuel is known,error,0,premium rows,True
+driver_age within 18 to 110,error,0,premium rows,True
+bonus_malus within 50 to 350,error,0,premium rows,True
+drivers within 1 to 20,error,0,premium rows,True
+vehicle_age within 0 to 100,error,0,premium rows,True
+premium within 1 to 50000,error,0,premium rows,True
+cover premiums add up to the total,error,0,premium rows,True
+claim payments are not negative,error,0,claims,True
+every claim belongs to an insured car,error,0,claims,True
+one premium record per car and year,warning,6,extra premium rows,False
+job is recorded,warning,34948,premium rows,False
+marital_status is recorded,warning,34948,premium rows,False
+cars are at most 40 years old,warning,23,rows,False
+claims have a payment,warning,328,closed at zero,False

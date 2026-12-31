@@ -1,0 +1,7 @@
+model,deviance_explained,predicted_to_actual,gini_claims,gini_cost,gini_cost_low,gini_cost_high,gap_to_price,gap_low,gap_high
+Average,0.0,1.0,0.0,0.0,0.0,0.0,-0.2577,-0.2871,-0.2218
+Covers held (baseline),0.0152,1.0001,0.1078,0.1498,0.1154,0.185,-0.1078,-0.1455,-0.0732
+Poisson GLM,0.0261,1.0006,0.1779,0.2166,0.1838,0.2492,-0.041,-0.0683,-0.0151
+Boosted trees,0.0241,1.0001,0.1701,0.21,0.1747,0.2469,-0.0476,-0.0761,-0.0193
+Cost model (Tweedie GLM),0.0109,0.9823,0.1486,0.2324,0.1964,0.2638,-0.0252,-0.0545,-0.0001
+Insurer's price,0.0086,1.0,0.1607,0.2577,0.2218,0.2871,0.0,0.0,0.0

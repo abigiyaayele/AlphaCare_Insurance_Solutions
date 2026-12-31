@@ -25,3 +25,18 @@ jobs:
       - run: ruff format --check .
       - run: mypy
       - run: pytest --cov=alphacare --cov-report=term
+
+  real-data:
+    # Downloads the pinned public files, runs every stage and checks the published conclusions.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -c requirements.lock -e ".[dev,dashboard]"
+      - run: alphacare run
+      - run: alphacare audit-2024
+      - run: alphacare score examples/new_cars.csv
+      - run: pytest -m real_data

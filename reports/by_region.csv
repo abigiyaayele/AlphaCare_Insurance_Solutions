@@ -1,0 +1,5 @@
+region,cars,claims_per_100_cars,average_premium,average_claim,loss_ratio,loss_ratio_capped,capped_low,capped_high
+Center,16978,13.3231,392.5657,980.8011,0.3329,0.32,0.2936,0.3477
+Headquarters,6080,15.6908,452.6384,1714.9801,0.5945,0.3416,0.2925,0.3897
+Paris area,4860,15.0617,481.7161,1323.5232,0.4138,0.3411,0.2908,0.3938
+South West,4196,13.9657,425.9517,1149.2321,0.3768,0.3679,0.3057,0.44
