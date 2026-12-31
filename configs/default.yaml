@@ -1,0 +1,25 @@
+# Every setting that changes a result is here.
+seed: 42
+
+source:
+  # Pinned to one commit of the CASdatasets repository, so the files cannot change under us.
+  base_url: https://raw.githubusercontent.com/dutangc/CASdatasets/a609b07b3a72acde087e2aba54544f5ad30fbb79/data
+  files:
+    premiums: {name: fremotor1prem0304a.rda, sha256: 01fc33a08b250e8dfcbb8e4caf146142b9cb869ed038ec94b83535e7610e245e}
+    claims: {name: fremotor1sev0304a.rda, sha256: 84f1f743ddb8af347b22bf53510da1e0ae363326751b981cbf547dc98e6ff648}
+
+portfolio:
+  year: 2003              # the only year whose claims pass the authenticity checks
+  large_claim_cap: 20000  # euros per car; the excess is spread over the whole portfolio
+  min_group_size: 500     # smaller areas are pooled as "Other"
+
+tests:
+  alpha: 0.05
+  permutations: 2000
+
+model:
+  folds: 5
+  bootstrap: 500
+
+pricing:
+  max_change: 0.15        # no premium moves by more than this in one year
