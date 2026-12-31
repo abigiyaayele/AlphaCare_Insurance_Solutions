@@ -40,3 +40,10 @@ jobs:
       - run: alphacare audit-2024
       - run: alphacare score examples/new_cars.csv
       - run: pytest -m real_data
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t alphacare .
+      - run: docker run --rm alphacare alphacare run

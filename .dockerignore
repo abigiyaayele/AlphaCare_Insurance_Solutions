@@ -1,0 +1,10 @@
+*
+!pyproject.toml
+!requirements.lock
+!README.md
+!src
+!configs
+!examples
+!dashboard.py
+**/__pycache__
+**/*.egg-info
