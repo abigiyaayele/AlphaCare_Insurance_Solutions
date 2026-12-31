@@ -1,0 +1,20 @@
+{
+  "segment": "optional covers up to 1, car age 14 or more",
+  "cars_unseen": 1100,
+  "cars_all": 2184,
+  "average_premium": 246.36245454545457,
+  "with_fee": {
+    "loss_ratio": 0.1709565396439171,
+    "low": 0.09829823516739275,
+    "high": 0.26118482980003127,
+    "portfolio": 0.3346951607689251
+  },
+  "without_fee": {
+    "loss_ratio": 0.21795553949747296,
+    "low": 0.12527369717013673,
+    "high": 0.3356506604877086,
+    "portfolio": 0.38221137072923744
+  },
+  "largest_supported_change": -0.12181927019254735,
+  "break_even_growth": 0.17224986346179483
+}

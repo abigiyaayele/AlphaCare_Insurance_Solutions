@@ -1,0 +1,31 @@
+{
+  "findings": [
+    {
+      "question": "Do claims risks differ between provinces?",
+      "claimed": "Reject: risk differences exist across provinces",
+      "problem": "The test crosses Province with CoverCategory, so it compares which covers people buy. No claim enters it.",
+      "confirmed": true
+    },
+    {
+      "question": "Does profit differ between zip codes?",
+      "claimed": "Fail to reject: no significant differences",
+      "problem": "The groups are MaritalStatus 'A' and 'B', and the measure is TotalPremium. Neither zip codes nor claims are used.",
+      "confirmed": true
+    },
+    {
+      "question": "Do women and men differ in risk?",
+      "claimed": "None: the cell stopped with an error",
+      "problem": "The cell crosses two groups that share no rows, so the table is empty.",
+      "confirmed": true
+    },
+    {
+      "question": "What should the premium be?",
+      "claimed": "None: no model was trained",
+      "problem": "The code encodes columns named smoker, region and children, which are not in the data. No fit() call follows.",
+      "confirmed": true
+    }
+  ],
+  "saved_mean_premium": 61.9055,
+  "saved_mean_claims": 64.86119,
+  "saved_loss_ratio": 1.0477
+}

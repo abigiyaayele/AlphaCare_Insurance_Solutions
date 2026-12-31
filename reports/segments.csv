@@ -1,0 +1,7 @@
+segment,cars,claims_per_100_when_learned,claims_per_100_cars,average_premium,average_claim,loss_ratio,loss_ratio_capped,capped_low,capped_high
+"optional covers up to 1, car age 14 or more",1100,5.0738,5.7273,246.3625,735.381,0.171,0.171,0.0983,0.2612
+"optional covers up to 1, car age up to 13",1806,8.495,9.247,300.3808,885.7006,0.2727,0.2727,0.2056,0.3511
+"optional covers 2 or more, not diesel, bonus-malus up to 58",3925,12.3785,13.3503,357.9491,835.8779,0.3118,0.3118,0.26,0.3702
+"optional covers 2 or more, not diesel, bonus-malus 59 or more",3322,15.9896,15.0813,495.8033,1170.6088,0.3561,0.3483,0.2897,0.4134
+"optional covers 2 or more, diesel, bonus-malus up to 61",3511,16.2604,16.491,436.412,1042.0069,0.3938,0.3935,0.3253,0.469
+"optional covers 2 or more, diesel, bonus-malus 62 or more",2124,19.4404,19.9153,614.0131,2670.8511,0.8663,0.3329,0.267,0.4018
