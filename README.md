@@ -23,3 +23,6 @@ Install and configure Data Version Control (DVC) to manage and document versions
 *Develop linear regression models to predict total claims for each zipcode.
 *Build a machine learning model to predict optimal premium values based on various features related to the insured car, owner, and location.
 *Assess the explanatory power of important features in the model.
+
+> **Status:** this project is being rebuilt. The 2024 notebooks are in `notebooks/archive_2024`,
+> which explains why their conclusions should not be used.
