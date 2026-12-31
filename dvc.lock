@@ -1,0 +1,122 @@
+schema: '2.0'
+stages:
+  build:
+    cmd: alphacare build
+    deps:
+    - path: src/alphacare/data
+      hash: md5
+      md5: 09753ac33279a164917b57d62292f56e.dir
+      size: 33016
+      nfiles: 12
+    params:
+      configs/default.yaml:
+        portfolio:
+          year: 2003
+          large_claim_cap: 20000
+          min_group_size: 500
+        source:
+          base_url: 
+            https://raw.githubusercontent.com/dutangc/CASdatasets/a609b07b3a72acde087e2aba54544f5ad30fbb79/data
+          files:
+            premiums:
+              name: fremotor1prem0304a.rda
+              sha256: 
+                01fc33a08b250e8dfcbb8e4caf146142b9cb869ed038ec94b83535e7610e245e
+            claims:
+              name: fremotor1sev0304a.rda
+              sha256: 
+                84f1f743ddb8af347b22bf53510da1e0ae363326751b981cbf547dc98e6ff648
+    outs:
+    - path: data/processed/portfolio.parquet
+      hash: md5
+      md5: d0fbcf6cb0f01f15578c82ba919c7c19
+      size: 1128326
+    - path: data/raw
+      hash: md5
+      md5: b879e940947050bfd28d87b2682407eb.dir
+      size: 1381003
+      nfiles: 2
+  analyse:
+    cmd: alphacare analyse
+    deps:
+    - path: data/processed/portfolio.parquet
+      hash: md5
+      md5: d0fbcf6cb0f01f15578c82ba919c7c19
+      size: 1128326
+    - path: src/alphacare/analysis
+      hash: md5
+      md5: a04e5b143323521668b0cf2ba2226a81.dir
+      size: 34271
+      nfiles: 8
+    params:
+      configs/default.yaml:
+        model.bootstrap: 500
+        seed: 42
+        tests:
+          alpha: 0.05
+          permutations: 2000
+    outs:
+    - path: reports/hypothesis_tests.csv
+      hash: md5
+      md5: d85c93d04911ce92e4dd02ce28b6c426
+      size: 931
+  model:
+    cmd: alphacare model
+    deps:
+    - path: data/processed/portfolio.parquet
+      hash: md5
+      md5: d0fbcf6cb0f01f15578c82ba919c7c19
+      size: 1128326
+    - path: src/alphacare/models/claims.py
+      hash: md5
+      md5: 6b5f5e0b85820ddd9e1072c8585a844d
+      size: 10259
+    params:
+      configs/default.yaml:
+        model:
+          folds: 5
+          bootstrap: 500
+        seed: 42
+    outs:
+    - path: models/claims.joblib
+      hash: md5
+      md5: 689d62504c1bfe03a121901a4cae37f4
+      size: 9157
+    - path: reports/model_comparison.csv
+      hash: md5
+      md5: 4f3ce01b7b507cea8417bd4167ff6fb4
+      size: 583
+  price:
+    cmd: alphacare price
+    deps:
+    - path: data/processed/portfolio.parquet
+      hash: md5
+      md5: d0fbcf6cb0f01f15578c82ba919c7c19
+      size: 1128326
+    - path: src/alphacare/analysis
+      hash: md5
+      md5: a04e5b143323521668b0cf2ba2226a81.dir
+      size: 34271
+      nfiles: 8
+    - path: src/alphacare/models
+      hash: md5
+      md5: 88e96dbee37844d0c66b4cee44f037b2.dir
+      size: 49034
+      nfiles: 6
+    params:
+      configs/default.yaml:
+        model:
+          folds: 5
+          bootstrap: 500
+        pricing:
+          max_change: 0.15
+        seed: 42
+    outs:
+    - path: models/price.joblib
+      hash: md5
+      md5: ef0efc0af32bf84817ac2775cfc0e13b
+      size: 9206
+    - path: reports/price_candidate.json
+      hash: md5
+      md5: 8b6663ea88a367c2e66c421b592e0c47
+      size: 567
